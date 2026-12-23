@@ -14,7 +14,7 @@
       <g transform="translate(0, 24)">
         <svg x="25" y="0" width="16" height="16" viewBox="0 0 16 16" fill="#06B6D4"><path d="M10.5 7.75a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0Zm1.43.75a4.002 4.002 0 0 1-7.86 0H.75a.75.75 0 1 1 0-1.5h3.32a4.001 4.001 0 0 1 7.86 0h3.32a.75.75 0 1 1 0 1.5h-3.32Z"/></svg>
         <text x="50" y="12.5" fill="#E6EDF3" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-weight="600" font-size="13">Total Commits (last year):</text>
-        <text x="225" y="12.5" fill="#E6EDF3" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-weight="700" font-size="13">580</text>
+        <text x="225" y="12.5" fill="#E6EDF3" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-weight="700" font-size="13">624</text>
       </g>
 
       <g transform="translate(0, 48)">
@@ -43,7 +43,7 @@
   </g>
   <g transform="translate(450, 118)">
     <circle cx="0" cy="0" r="40" fill="none" stroke="#21262D" stroke-width="6"/>
-    <circle cx="0" cy="0" r="40" fill="none" stroke="#7C3AED" stroke-width="6" stroke-linecap="round" stroke-dasharray="251.33" stroke-dashoffset="80.42" transform="rotate(-90)"/>
-    <text x="0" y="8" text-anchor="middle" fill="#E6EDF3" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-weight="800" font-size="24">A</text>
+    <circle cx="0" cy="0" r="40" fill="none" stroke="#7C3AED" stroke-width="6" stroke-linecap="round" stroke-dasharray="251.33" stroke-dashoffset="50.27" transform="rotate(-90)"/>
+    <text x="0" y="8" text-anchor="middle" fill="#E6EDF3" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-weight="800" font-size="24">A+</text>
   </g>
 </svg>
